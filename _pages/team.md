@@ -12,7 +12,7 @@ author_profile: true
 * Siyu Hou, Postdoc (08/2023 - Present).
 * Hui Wan, Postdoc (09/2024 - Present).
 * Penghui Yang, Postdoc (12/2024 - Present).
-* Liye Zhang, Postdoc (06/2026 - Present), co-advised with Prof. Ke Xu.
+* Liye Zhang, Postdoc (06/2026 - Present).
 * Edoardo Marchionni, PhD Student (09/2025 - Present), admitted to the Yale Statistics and Data Science PhD program in 2023; Peter Salovey and Marta Moret Data Science Fellow.
 * Zhenia Rudyk, PhD Student (09/2025 - Present), admitted to the Yale Statistics and Data Science PhD program in 2024.
 * Yanlin Tong, PhD Student (05/2022 - Present), admitted to UM Biostatistics PhD program in 2023, co-advised with Prof. William Wen. 

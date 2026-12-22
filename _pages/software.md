@@ -15,9 +15,9 @@ BASS is a method for multi-scale and multi-sample analysis in spatial transcript
 * Contact <a href="mailto:zlisph@umich.edu">Zheng Li</a> with any questions, comments, or bugs reports.
 
 
-## CAsual relationship identificatioN using ONe sample instrumental variable model (Canon)
+## CAusal relationship identificatioN using ONe sample instrumental variable model (Canon)
 
-Canon (CAsual relationship identificatioN using ONe sample instrumental variable model) is a one-sample IV analysis method specifically designed to systematically identify genes potentially causally influenced by perturbed target genes across different sc-CRISPR platforms. Canon examines one gene pair at a time, employs a probabilistic model to automatically select valid IVs among gRNAs, relies on a scalable sampling-based algorithm for calibrated p-values computation, while explicitly accounting for the correlation between exposure and outcome genes inherent to the one-sample design and directly modeling the off-target effects of gRNAs on the outcome genes. As a result, Canon provides effective type I error control and high power across different sc-CRISPR platforms. 
+Canon (CAusal relationship identificatioN using ONe sample instrumental variable model) is a one-sample IV analysis method specifically designed to systematically identify genes potentially causally influenced by perturbed target genes across different sc-CRISPR platforms. Canon examines one gene pair at a time, employs a probabilistic model to automatically select valid IVs among gRNAs, relies on a scalable sampling-based algorithm for calibrated p-values computation, while explicitly accounting for the correlation between exposure and outcome genes inherent to the one-sample design and directly modeling the off-target effects of gRNAs on the outcome genes. As a result, Canon provides effective type I error control and high power across different sc-CRISPR platforms. 
 
 * The software is currently available on <a href="https://github.com/pekjoonwu/Canon">github</a>, with a tutorial available <a href="https://pekjoonwu.github.io/Canon-analysis/index.html">here</a>.
 * Citation: Peijun Wu, and Xiang Zhou (2026). Canon enables causal inference of downstream genes in single-cell CRISPR studies via instrumental variable analysis. Proc Natl Acad Sci U.S.A. 123: e2525359123.
@@ -83,11 +83,11 @@ ECCO is computationally efficient approach for determining the optimal number of
 * Contact <a href="mailto:xafanyue@stu.xjtu.edu.cn">Yue Fan</a> with any questions, comments, or bugs reports.
 
 
-## subcelluar Expression LocaLization Analysis (ELLA)
+## subcellular Expression LocaLization Analysis (ELLA)
 
 ELLA is a statistical method for modeling the subcellular localization of mRNAs and detecting genes that display spatial variation within cells in high-resolution spatial transcriptomics. ELLA utilizes a nonhomogeneous Poisson process to model the spatial count data within cells, creates a unified cellular coordinate system to anchor diverse shapes and morphologies across cells, and relies on an expression intensity function to capture the subcellular spatial distribution of mRNAs. ELLA can be applied to an arbitrary number of cells and detect a wide variety of subcellular localization patterns across diverse spatial transcriptomic techniques, while producing effective control of type I error and yielding high statistical power. With a computationally efficient algorithm, ELLA is scalable to tens of thousands of genes across tens of thousands of cells.
 
-* The package is currently available on <a href="https://github.com/jadexq/ELLA/tree/main">github</a> with a tutorail available <a href="https://jadexq.github.io/ELLA/">here</a>.
+* The package is currently available on <a href="https://github.com/jadexq/ELLA/tree/main">github</a> with a tutorial available <a href="https://jadexq.github.io/ELLA/">here</a>.
 * Citation: Jade Xiaoqing Wang, and Xiang Zhou (2025). ELLA: Modeling subcellular spatial variation of gene expression within cells in high-resolution spatial transcriptomics. Nature Communications. 16: 9920.
 * Contact <a href="mailto:jadewang@tamu.edu">Jade Wang</a> with any questions, comments, or bugs reports.
 
@@ -137,7 +137,7 @@ GEMMA is the software implementing the Genome-wide Efficient Mixed Model Associa
 * It fits a univariate linear mixed model (LMM) for marker association tests with a single phenotype to account for population stratification and sample structure, and for estimating the proportion of variance in phenotypes explained (PVE) by typed genotypes (i.e. "chip heritability").
 * It fits a multivariate linear mixed model (mvLMM) for testing marker associations with multiple phenotypes simultaneously while controlling for population stratification, and for estimating genetic correlations among complex phenotypes.
 * It fits a Bayesian sparse linear mixed model (BSLMM) using Markov chain Monte Carlo (MCMC) for estimating PVE by typed genotypes, predicting phenotypes, and identifying associated markers by jointly modeling all markers while controlling for population structure.
-* It estimates variance component/SNP heritability, and partitions it by different SNP functional categories. In particular, it uses HE regression or REML AI algorithm to estimate variance components when individual-level data are available. It uses MQS to estimate variance components when only summary statisics are available. 
+* It estimates variance component/SNP heritability, and partitions it by different SNP functional categories. In particular, it uses HE regression or REML AI algorithm to estimate variance components when individual-level data are available. It uses MQS to estimate variance components when only summary statistics are available. 
 
 It is computationally efficient for large scale GWAS and uses freely available open-source numerical libraries.
 
@@ -219,11 +219,11 @@ MACAU is the software implementing the Mixed model Association for Count data vi
 * Downloads:
   * <a href="macau">Executable</a>, Version 1.40, for x86 64-bit Linux, compiled on 08/09/2019.
   * <a href="macau-v1.40.rar">Source Code</a>, Version 1.40, last modified on 08/09/2019.
-  * <a href="macau-example.tar.gz">Example Data Sets</a>: a bisulfite sequencing data with 438,865 methylation sites for 50 baboons; and	an RNA squencing data with 12,018 genes for 63 baboons.
+  * <a href="macau-example.tar.gz">Example Data Sets</a>: a bisulfite sequencing data with 438,865 methylation sites for 50 baboons; and	an RNA sequencing data with 12,018 genes for 63 baboons.
   * <a href="MACAUmanual.pdf">User Manual</a>, last edited on 03/15/2017.
   * <a href="bb.r">R script</a> to fit a beta-binomial model.
 * Citations: 
-  * Binomial mixed models for bisulfite sequencing analysis: Amanda J. Lea, Jenny Tung, and Xiang Zhou (2015). A flexible, effcient binomial mixed model for identifying differential DNA methylation in bisulfite sequencing data. PLoS Genetics. 11: e1005650.
+  * Binomial mixed models for bisulfite sequencing analysis: Amanda J. Lea, Jenny Tung, and Xiang Zhou (2015). A flexible, efficient binomial mixed model for identifying differential DNA methylation in bisulfite sequencing data. PLoS Genetics. 11: e1005650.
   * Poisson mixed models for RNA sequencing analysis: Shiquan Sun, Michelle Hood, Laura Scott, Qinke Peng, Sayan Mukherjee, Jenny Tung, and Xiang Zhou (2017). Differential expression analysis for RNAseq using Poisson mixed models. Nucleic Acids Research. 45(11): e106.
 * Contact <a href="mailto:sqsunsph@xjtu.edu.cn">Shiquan Sun</a> with any questions, comments, or bugs reports.
 
@@ -300,7 +300,7 @@ moPMR-Egger, which extends PMR-Egger towards analyzing multiple outcome traits i
 
 ## Penalized QuasiLikelihood for genomic Sequencing count data (PQLseq/PQLseq2)
 
-PQLseq is a method that fits generalized linear mixed models for analyzing RNA sequencing and bisulfite sequencing data. It estimates gene expression or methylation heritability for count data. It performs differential expression analysis in the presence of individual relatedness or population stratificaiton.
+PQLseq is a method that fits generalized linear mixed models for analyzing RNA sequencing and bisulfite sequencing data. It estimates gene expression or methylation heritability for count data. It performs differential expression analysis in the presence of individual relatedness or population stratification.
 
 * PQLseq is available on <a href="https://github.com/xzhoulab/PQLseq">github</a> and <a href="https://cran.r-project.org/web/packages/PQLseq/index.html">CRAN</a>, with a <a href="PQLseqManual.pdf">User Manual</a> (last edited on 03/20/2018) and <a href="pqlseq_SA_update.R">an updated R script</a> for accessing the residuals, tau1 and tau2 (modified on 04/05/2023).
 * PQLseq 2, which is a faster re-implementation of PQLseq, is available on <a href="https://github.com/zhengli09/PQLseq2">github</a>. 
@@ -365,7 +365,7 @@ SpaDOT a deep-learning-based computational method designed to accurately identif
 * Contact <a href="mailto:wenjinma@umich.edu">Wenjing Ma</a> with any questions, comments, or bugs reports.
 
 
-## Spatiall aware probabilistic Principal Component Analysis (SpatialPCA)
+## Spatially aware probabilistic Principal Component Analysis (SpatialPCA)
 
 SpatialPCA is the software that perform spatially aware dimension reduction for spatial transcriptomics. SpatialPCA explicitly models the spatial correlation structure across tissue locations to preserve the neighboring similarity of the original data in the low dimensional manifold. The low dimensional components obtained from SpatialPCA thus contain valuable spatial correlation information and can be directly paired with existing computational tools developed in scRNA-seq for effective and novel downstream analysis in spatial transcriptomics. In particular, the low-dimensional components from SpatialPCA can be paired with scRNA-seq clustering methods to enable effective de novo tissue domain detection and can be paired with scRNA-seq trajectory inference methods to enable effective developmental trajectory inference on the tissue. Because of the data generative nature of SpatialPCA and its explicit modeling of spatial correlation, it can also be used to impute the low dimensional components on new and unmeasured spatial locations, facilitating the construction of a refined spatial map with a resolution much higher than that measured in the original study.
 
@@ -378,7 +378,7 @@ SpatialPCA is the software that perform spatially aware dimension reduction for 
 
 ## Spatial PAttern Recognition via Kernels (SPARK and SPARK-X)
 
-SPARK and SPARK-X are methods for detecting genes with spatial expression patterns in spatially resolved transcriptomic studies. SPARK directly models count data generated from various spatial resolved transcriptomic techniques through generalized spatial linear models. While SPARK-X relies on a scalable non-parametric testing framework to model a wide variety of spatial transcriptomics data collected through different technologies. Both SPARK and SPARK-X rely on algebraic innovations for scalable computatation as well as newly developed statistical formulas for hypothesis testing, producing well-calibrated p-values and yielding high statistical power. Both SPARK and SPARK-X are implemented in the SPARK software.
+SPARK and SPARK-X are methods for detecting genes with spatial expression patterns in spatially resolved transcriptomic studies. SPARK directly models count data generated from various spatial resolved transcriptomic techniques through generalized spatial linear models. While SPARK-X relies on a scalable non-parametric testing framework to model a wide variety of spatial transcriptomics data collected through different technologies. Both SPARK and SPARK-X rely on algebraic innovations for scalable computation as well as newly developed statistical formulas for hypothesis testing, producing well-calibrated p-values and yielding high statistical power. Both SPARK and SPARK-X are implemented in the SPARK software.
 
 * The software is currently available on <a href="https://xzhoulab.github.io/SPARK/">github</a>.
 * All analysis scripts used in the two papers are available <a href="https://xzhoulab.github.io/SPARK/03_experiments/">here</a>.
