@@ -15,10 +15,12 @@ The full list of publications is available on <u><a href="https://scholar.google
 * Peiyao Zhao, Justin A. Colacino, Ying Ma# and Xiang Zhou# (2026). Enhancing cell type deconvolution in spatial transcriptomics through incorporating multiple reference panels. PLOS Genetics. 22: e1012345.
 * Chao Ning, and Xiang Zhou (2026). Genome-wide detection of genotype–environment interactions at biobank scale with fastGxE. Nature Genetics. 58: 3028–3036.
 * Lu Liu, Zhongshang Yuan#, and Xiang Zhou# (2026). Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies. Nature Communications. 17. <a href="https://doi.org/10.1038/s41467-026-79257-3">doi: 10.1038/s41467-026-79257-3</a>.
+* Zhonghe Shao, Tongyan Liu, Shizhen Xiang, Yuge Ye, Yifan Kong, Xi Cao, Yunlong Guan, Ping Zeng, Xiang Zhou#, and Xingjie Hao# (2026). HERCULES: A Bayesian framework for cross-ancestry polygenic risk prediction with functional annotations. Nature Communications. 17. <a href="https://doi.org/10.1038/s41467-026-81269-y">doi: 10.1038/s41467-026-81269-y</a>.
 * Peijun Wu, and Xiang Zhou (2026). Canon enables causal inference of downstream genes in single-cell CRISPR studies via instrumental variable analysis. Proc Natl Acad Sci U.S.A. 123: e2525359123.
 * Jade Xiaoqing Wang, Zhao-Hua Lu, Wilburn E. Reddick, Heather M. Conklin, John O. Glass, Lisa Jacola, Arzu Onar-Thomas, Sima Jeha, Cheng Cheng, Xiang Zhou#, and Yimei Li# (2026). High-dimensional mediation analysis with network mediators: Applications to pediatric acute lymphoblastic leukemia. Statistics in Medicine. 45: e70756.
 * Chang Xu\*, Siyu Hou\*, and Xiang Zhou (2026). Calibrated prediction intervals for polygenic scores: Updated comparisons, contextual calibration, and data normalization. <a href="https://www.medrxiv.org/content/10.64898/2026.05.15.26353336v1">medRxiv</a>.
 * Haihan Zhang, Kevin He, Lam C. Tsoi, and Xiang Zhou (2026). mFABIO: An integrative multi-tissue TWAS fine-mapping approach to prioritize potentially causal genes and tissues underlying binary traits. PLOS Genetics. 22: e1012157.
+* Liye Zhang, Ran Yan, Weiming Gong, Xiang Zhou#, Lu Liu#, and Zhongshang Yuan# (2026). METEOR: A data-adaptive Mendelian randomization method for powerful detection of shared and specific exposures underlying multiple outcomes. Briefings in Bioinformatics. 27: bbag364.
 * Boran Gao#, Zheng Li, and Xiang Zhou# (2026). Protocol: Estimating cross-ancestry local genetic correlation using Logica. STAR Protocols. 7: 104299.
 
 ## 2025
@@ -33,12 +35,12 @@ The full list of publications is available on <u><a href="https://scholar.google
 
 ## 2024
 
-* Haihan Zhang, Kevin He, Lam C. Tsoi, and Xiang Zhou (2024). FABIO: A TWAS fine-mapping method for prioritizing causal genes in binary traits. PLOS Genetics. e1011503.
+* Haihan Zhang, Kevin He, Zheng Li, Lam C. Tsoi, and Xiang Zhou (2024). FABIO: TWAS fine-mapping to prioritize causal genes for binary traits. PLOS Genetics. 20: e1011503.
 * Peijun Wu, and Xiang Zhou (2024). Statistical and computational methods for enabling the clinical and translational application of spatial transcriptomics. Clinical and Translational Medicine. 14: e70119.
 * Ying Ma, and Xiang Zhou (2024). Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics. Nature Methods. 21: 1231-1244.
 * Sheng Yang#, and Xiang Zhou# (2024). <a href="https://spatialtranscriptomicsanalysis.com">SRT-Server</a>: Powering the analysis of spatial transcriptomic data. Genome Medicine. 16: 18.
 * Lu Liu, Ran Yan, Ping Guo, Jiadong Ji, Weiming Gong, Fuzhong Xue, Zhongshang Yuan#, and Xiang Zhou# (2024). Conditional transcriptome-wide association study for fine-mapping candidate causal genes. Nature Genetics. 56: 348–356.
-* Boran Gao, and Xiang Zhou (2024). MESuSiE: Multi-ancestry fine-mapping for scalable and powerful discovery of shared and ancestry-specific putative causal variants in genome-wide association studies. Nature Genetics. 56: 170-179.
+* Boran Gao, and Xiang Zhou (2024). MESuSiE enables scalable and powerful multi-ancestry fine-mapping of causal variants in genome-wide association studies. Nature Genetics. 56: 170-179.
 
 ## 2023
 
@@ -85,7 +87,7 @@ The full list of publications is available on <u><a href="https://scholar.google
 * Lulu Shang\*, Jennifer A. Smith\*, Wei Zhao, Minjung Kho, Stephen T. Turner, Thomas H. Mosley, Sharon L.R. Kardia#, and Xiang Zhou# (2020). Genetic architecture of gene expression in European and African Americans: An eQTL mapping study in GENOA. American Journal of Human Genetics. 106: 496-512.
 * Ying Ma\*, Shiquan Sun\*, Xuequn Shang, Evan T. Keller, Mengjie Chen and Xiang Zhou (2020). Integrative differential expression and gene set enrichment analysis using summary statistics for scRNA-Seq studies. Nature Communications. 11: 1585.
 * Yanyi Song, Xiang Zhou#, Min Zhang, Wei Zhao, Yongmei Liu, Sharon Kardia, Ana Diez Roux, Belinda Needham, Jennifer A Smith and Bhramar Mukherjee# (2020). Bayesian shrinkage estimation of high dimensional causal mediation effects in omics studies. Biometrics. 76: 700-710.
-* Shiquan Sun\*, Jiaqiang Zhu\* and Xiang Zhou (2020). Statistical analysis of spatial expression pattern for spatially resolved transcriptomic studies. Nature Methods. 17: 193-200.
+* Shiquan Sun\*, Jiaqiang Zhu\* and Xiang Zhou (2020). Statistical analysis of spatial expression patterns for spatially resolved transcriptomic studies. Nature Methods. 17: 193-200.
 
 ## 2019
 

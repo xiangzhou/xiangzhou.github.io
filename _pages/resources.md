@@ -10,7 +10,7 @@ author_profile: true
 
 * The current server is accessible <a href="https://spatialtranscriptomicsanalysis.com">here</a>, with source code available on <a href="https://github.com/biostat0903/SRT-Server">github</a>.
 
-* Citation: Sheng Yang, and Xiang Zhou (2023). SRT-Server: Powering the analysis of spatial transcriptomic data. Genome Medicine.
+* Citation: Sheng Yang, and Xiang Zhou (2024). SRT-Server: Powering the analysis of spatial transcriptomic data. Genome Medicine. 16: 18.
 
 
 ## PGS-Server for constructing polygenic scores in genome-wide association studies
@@ -41,7 +41,7 @@ author_profile: true
 
 * All analysis code and scripts used in the paper are available on <a href="https://github.com/shangll123/GENOA_meQTL">github</a>.
 
-* Citation: Lulu Shang, Wei Zhao, Yi Zhe Wang, Zheng Li, Jerome Choi, Minjung Kho, Thomas H. Mosley, Sharon L.R. Kardia, Jennifer A. Smith#, Xiang Zhou# (2022). Genetic determinants of DNA methylation in African Americans: An meQTL mapping study in GENOA. 
+* Citation: Lulu Shang, Wei Zhao, Yi Zhe Wang, Zheng Li, Jerome J. Choi, Minjung Kho, Thomas H. Mosley, Sharon L.R. Kardia, Jennifer A. Smith#, and Xiang Zhou# (2023). meQTL mapping in the GENOA study reveals genetic determinants of DNA methylation in African Americans. Nature Communications. 14: 2711. 
 
 * Contact <a href="mailto:shanglu@umich.edu">Lulu Shang</a> with any questions and comments.
 

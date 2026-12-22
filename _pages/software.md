@@ -11,7 +11,7 @@ author_profile: true
 BASS is a method for multi-scale and multi-sample analysis in spatial transcriptomics. BASS performs multi-scale transcriptomic analyses in the form of joint cell type clustering and spatial domain detection, with the two analytic tasks carried out simultaneously within a Bayesian hierarchical modeling framework. For both analyses, BASS properly accounts for the spatial correlation structure and seamlessly integrates gene expression information with spatial localization information to improve their performance. In addition, BASS is capable of multi-sample analysis that jointly models multiple tissue sections/samples, facilitating the integration of spatial transcriptomic data across tissue samples.
 
 * The software package is currently available on <a href="https://github.com/zhengli09/BASS">github</a>.
-* Citation: Zheng Li, and Xiang Zhou (2022). Multi-scale and multi-sample analysis enables accurate cell type clustering and spatial domain detection in spatial transcriptomic studies. Genome Biology. 23: 168.
+* Citation: Zheng Li, and Xiang Zhou (2022). BASS: Multi-scale and multi-sample analysis enables accurate cell type clustering and spatial domain detection in spatial transcriptomic studies. Genome Biology. 23: 168.
 * Contact <a href="mailto:zlisph@umich.edu">Zheng Li</a> with any questions, comments, or bugs reports.
 
 
@@ -97,7 +97,7 @@ ELLA is a statistical method for modeling the subcellular localization of mRNAs 
 FABIO is a transcriptome-wide association study (TWAS) fine-mapping method specifically designed for binary traits that is capable of modeling all genes jointly on an entire chromosome. FABIO relies on a probit model to directly relate multiple GReX to binary outcome. Additionally, it jointly models all genes located on a chromosome to account for the correlation among GReX arising from cis-SNP LD and expression correlation across genomic regions. As a result, FABIO effectively controls false discoveries while offering substantial power gains over existing TWAS fine-mapping approaches.
 
 * The software is currently available on <a href="https://github.com/superggbond/FABIO/">github</a>.
-* Citation: Haihan Zhang, Kevin He, Lam C. Tsoi, and Xiang Zhou (2024). FABIO: A TWAS fine-mapping method for prioritizing causal genes in binary traits. PLOS Genetics. e1011503.
+* Citation: Haihan Zhang, Kevin He, Zheng Li, Lam C. Tsoi, and Xiang Zhou (2024). FABIO: TWAS fine-mapping to prioritize causal genes for binary traits. PLOS Genetics. 20: e1011503.
 * Contact <a href="mailto:hhzhang@umich.edu">Haihan Zhang</a> with any questions, comments, or bugs reports.
 
 
@@ -169,7 +169,7 @@ iDEA is a method for performing joint differential expression (DE) and gene set 
 
 * The package is currently available on <a href="https://xzhoulab.github.io/iDEA/">github</a>.
 * All analysis scripts used in the paper is available <a href="https://github.com/xzhoulab/iDEA-Analysis">here</a>.
-* Citation: Ying Ma\*, Shiquan Sun\*, Xuequn Shang, Evan T. Keller, Mengjie Chen and Xiang Zhou (2020). Integrative differential expression and gene set enrichment analysis using summary statistics for single cell RNAseq studies. Nature Communications. 11: 1585.
+* Citation: Ying Ma\*, Shiquan Sun\*, Xuequn Shang, Evan T. Keller, Mengjie Chen and Xiang Zhou (2020). Integrative differential expression and gene set enrichment analysis using summary statistics for scRNA-seq studies. Nature Communications. 11: 1585.
 * Contact <a href="mailto:sqsunsph@xjtu.edu.cn">Shiquan Sun</a> or <a href="mailto:ying_ma@brown.edu">Ying Ma</a> with any questions, comments, or bugs reports.
 
 
@@ -179,7 +179,7 @@ IMAGE is a method that performs methylation quantitative trait locus (mQTL) mapp
 
 * The software is currently available on <a href="https://github.com/fanyue322/IMAGE">github</a>.
 * All analysis scripts used in the paper are available <a href="https://github.com/fanyue322/IMAGEreproduce">here</a>.
-* Citation: Yue Fan, Tauras P. Vilgalys, Shiquan Sun, Qinke Peng, Jenny Tung and Xiang Zhou (2019). High-powered detection of genetic effects on DNA methylation using integrated methylation QTL mapping and allele-specific analysis. Genome Biology. 20: 220.
+* Citation: Yue Fan, Tauras P. Vilgalys, Shiquan Sun, Qinke Peng, Jenny Tung and Xiang Zhou (2019). IMAGE: High-powered detection of genetic effects on DNA methylation using integrated methylation QTL mapping and allele-specific analysis. Genome Biology. 20: 220.
 * Contact <a href="mailto:xafanyue@stu.xjtu.edu.cn">Yue Fan</a> with any questions, comments, or bugs reports.
 
 
@@ -242,7 +242,7 @@ MAPIT is the software implementing the new strategy for mapping epistasis: inste
 MESuSiE is a method for multi-ancestry fine-mapping analysis in genome-wide association studies. MESuSiE explicitly models both shared and ancestry-specific causal variants across ancestries, properly accounts for the diverse LD pattern observed in different ancestries, relies on GWAS marginal summary statistics as input, and extends the recent scalable variational inference algorithm SuSiE, which was developed for ancestry-specific fine-mapping, towards scalable multi-ancestry fine-mapping.
 
 * The software is currently available on <a href="https://github.com/borangao/MESuSiE">github</a>.
-* Citation: Boran Gao, and Xiang Zhou (2024). MESuSiE: Multi-ancestry fine-mapping for scalable and powerful discovery of shared and ancestry-specific putative causal variants in genome-wide association studies. Nature Genetics. 56: 170-179.
+* Citation: Boran Gao, and Xiang Zhou (2024). MESuSiE enables scalable and powerful multi-ancestry fine-mapping of causal variants in genome-wide association studies. Nature Genetics. 56: 170-179.
 * Contact <a href="mailto:borang@umich.edu">Boran Gao</a> with any questions, comments, or bugs reports.
 
 
@@ -293,7 +293,7 @@ moPMR-Egger, which extends PMR-Egger towards analyzing multiple outcome traits i
 
 * The package is currently available on <a href="https://github.com/yuanzhongshang/PMR">github</a>.
 * Citations:
-  * Zhongshang Yuan, Huanhuan Zhu, Ping Zeng, Sheng Yang, Shiquan Sun, Can Yang, Jin Liu, and Xiang Zhou (2020). Testing and controlling for horizontal pleiotropy with the probabilistic Mendelian randomization in transcriptome-wide association studies. Nature Communications. 11: 3861.
+  * Zhongshang Yuan, Huanhuan Zhu, Ping Zeng, Sheng Yang, Shiquan Sun, Can Yang, Jin Liu, and Xiang Zhou (2020). Testing and controlling for horizontal pleiotropy with probabilistic Mendelian randomization in transcriptome-wide association studies. Nature Communications. 11: 3861.
   * Lu Liu, Ping Zeng, Fuzhong Xue, ZhongshangYuan, and Xiang Zhou (2021). Multi-trait transcriptome-wide association studies with probabilistic Mendelian randomization. American Journal of Human Genetics. 108: 240-256.
 * Contact <a href="mailto:yuanzhongshang@sdu.edu.cn">Zhongshang Yuan</a> or <a href="mailto:luliuu@umich.edu">Lu Liu</a> with any questions, comments, or bugs reports.
 
@@ -383,8 +383,8 @@ SPARK and SPARK-X are methods for detecting genes with spatial expression patter
 * The software is currently available on <a href="https://xzhoulab.github.io/SPARK/">github</a>.
 * All analysis scripts used in the two papers are available <a href="https://xzhoulab.github.io/SPARK/03_experiments/">here</a>.
 * Citations:
-  * Shiquan Sun\*, Jiaqiang Zhu\*, and Xiang Zhou (2020). Statistical analysis of spatial expression pattern for spatially resolved transcriptomic studies. Nature Methods. 17: 193-200. 
-  * Jiaqiang Zhu, Shiquan Sun, and Xiang Zhou (2021). Non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies. Genome Biology. 22: 184.
+  * Shiquan Sun\*, Jiaqiang Zhu\*, and Xiang Zhou (2020). Statistical analysis of spatial expression patterns for spatially resolved transcriptomic studies. Nature Methods. 17: 193-200. 
+  * Jiaqiang Zhu, Shiquan Sun, and Xiang Zhou (2021). SPARK-X: Non-parametric modeling enables scalable and robust detection of spatial expression patterns for large spatial transcriptomic studies. Genome Biology. 22: 184.
 * Contact <a href="mailto:jiaqiang@umich.edu">Jiaqiang Zhu</a> or <a href="mailto:sqsunsph@xjtu.edu.cn">Shiquan Sun</a> with any questions, comments, or bugs reports.
 
 
