@@ -20,7 +20,7 @@ BASS is a method for multi-scale and multi-sample analysis in spatial transcript
 Canon (CAsual relationship identificatioN using ONe sample instrumental variable model) is a one-sample IV analysis method specifically designed to systematically identify genes potentially causally influenced by perturbed target genes across different sc-CRISPR platforms. Canon examines one gene pair at a time, employs a probabilistic model to automatically select valid IVs among gRNAs, relies on a scalable sampling-based algorithm for calibrated p-values computation, while explicitly accounting for the correlation between exposure and outcome genes inherent to the one-sample design and directly modeling the off-target effects of gRNAs on the outcome genes. As a result, Canon provides effective type I error control and high power across different sc-CRISPR platforms. 
 
 * The software is currently available on <a href="https://github.com/pekjoonwu/Canon">github</a>, with a tutorial available <a href="https://pekjoonwu.github.io/Canon-analysis/index.html">here</a>.
-* Citation: Peijun Wu, and Xiang Zhou (2025). Canon: Causal inference of downstream genes in single cell CRISPR studies via instrumental variable analysis. 
+* Citation: Peijun Wu, and Xiang Zhou (2026). Canon enables causal inference of downstream genes in single-cell CRISPR studies via instrumental variable analysis. Proc Natl Acad Sci U.S.A. 123: e2525359123.
 * Contact <a href="mailto:pekjoonw@umich.edu">Peijun Wu</a> with any questions, comments, or bugs reports.
 
 
@@ -30,7 +30,7 @@ CARD is the software that leverages cell type specific expression information fr
 
 * The software is currently available on <a href="https://github.com/YingMa0107/CARD/">github</a>, with a tutorial available <a href="https://yingma0107.github.io/CARD/">here</a>.
 * All scripts for reproducing the results presented in the paper is available on <a href="https://github.com/YingMa0107/CARD-Analysis">github</a>.
-* Citation: Ying Ma, and Xiang Zhou (2022). Spatially informed cell type deconvolution for spatial transcriptomics. Nature Biotechnology. 40: 1349–1359.
+* Citation: Ying Ma, and Xiang Zhou (2022). Spatially informed cell-type deconvolution for spatial transcriptomics. Nature Biotechnology. 40: 1349–1359.
 * Contact <a href="mailto:ying_ma@brown.edu">Ying Ma</a> with any questions, comments, or bugs reports.
 
 
@@ -40,7 +40,7 @@ CARD is the software that leverages cell type specific expression information fr
 CELINA is the software that can be used to systematically identify cell type specific spatially variable genes (ct-SVGs) across a variety of spatial transcriptomics platforms. Celina examines one gene at a time and uses a spatially varying coefficient model to explicitly and accurately model gene’s spatial expression pattern in relation to the cell type distribution across tissue locations. As a result, Celina provides effective type I error control and high statistical power in both single cell and spot resolution spatial transcriptomics.
 
 * The software is currently available on the <a href="https://lulushang.org/Celina_Tutorial/index.html">website</a> with source code available on <a href="https://github.com/pekjoonwu/CELINA">github</a>.
-* Citation: Lulu Shang, Peijun Wu, and Xiang Zhou (2025). Statistical identification of cell type-specific spatially variable genes in spatial transcriptomics. Nature Communications. in press.
+* Citation: Lulu Shang, Peijun Wu, and Xiang Zhou (2025). Statistical identification of cell type-specific spatially variable genes in spatial transcriptomics. Nature Communications. 16: 1059.
 * Contact <a href="mailto:lshang@mdanderson.org">Lulu Shang</a> or <a href="mailto:pekjoonw@umich.edu">Peijun Wu</a> with any questions, comments, or bugs reports.
 
 
@@ -79,7 +79,7 @@ ECCO is computationally efficient approach for determining the optimal number of
 
 * The package, along with its GTEx eQTL mapping results, is currently available on <a href="https://github.com/fanyue322/ECCO">github</a>.
 * Scripts to reproduce all results in the manuscript are available at <a href="https://github.com/fanyue322/ECCOreproduce">here</a>.
-* Citation: Fan Yue, Huanhuan Zhu, Yanyi Song, Qinke Peng and Xiang Zhou (2021). Efficient and effective control of confounding in eQTL mapping studies through joint differential expression and Mendelian randomization analyses. Bioinformatics. 37: 296–302.
+* Citation: Yue Fan, Huanhuan Zhu, Yanyi Song, Qinke Peng and Xiang Zhou (2021). Efficient and effective control of confounding in eQTL mapping studies through joint differential expression and Mendelian randomization analyses. Bioinformatics. 37: 296–302.
 * Contact <a href="mailto:xafanyue@stu.xjtu.edu.cn">Yue Fan</a> with any questions, comments, or bugs reports.
 
 
@@ -88,7 +88,7 @@ ECCO is computationally efficient approach for determining the optimal number of
 ELLA is a statistical method for modeling the subcellular localization of mRNAs and detecting genes that display spatial variation within cells in high-resolution spatial transcriptomics. ELLA utilizes a nonhomogeneous Poisson process to model the spatial count data within cells, creates a unified cellular coordinate system to anchor diverse shapes and morphologies across cells, and relies on an expression intensity function to capture the subcellular spatial distribution of mRNAs. ELLA can be applied to an arbitrary number of cells and detect a wide variety of subcellular localization patterns across diverse spatial transcriptomic techniques, while producing effective control of type I error and yielding high statistical power. With a computationally efficient algorithm, ELLA is scalable to tens of thousands of genes across tens of thousands of cells.
 
 * The package is currently available on <a href="https://github.com/jadexq/ELLA/tree/main">github</a> with a tutorail available <a href="https://jadexq.github.io/ELLA/">here</a>.
-* Citation: Jade Xiaoqing Wang, and Xiang Zhou (2025). ELLA: Modeling subcellular spatial variation of gene expression within cells in high-resolution spatial transcriptomics. 16: 9920.
+* Citation: Jade Xiaoqing Wang, and Xiang Zhou (2025). ELLA: Modeling subcellular spatial variation of gene expression within cells in high-resolution spatial transcriptomics. Nature Communications. 16: 9920.
 * Contact <a href="mailto:jadewang@tamu.edu">Jade Wang</a> with any questions, comments, or bugs reports.
 
 
@@ -116,7 +116,7 @@ FastCCC is a highly scalable, permutation-free statistical toolkit tailored to i
 fastGxE is a scalable and effective genome-wide multi-environment genotype-environment interaction (GxE) method designed to identify genetic variants that interact with one or multiple environmental factors. fastGxE controls for both polygenic effects and polygenic interaction effects, is robust to the number of environmental factors contributing to GxE interactions, and ensures scalability for genome-wide analysis in large biobank studies. fastGxE is accompanied with the algorithm mmSuSiE, which is an extension of SuSiE specifically designed for mixed-model analysis and aims to identify the environmental factors driving the detected GxE interactions by fastGxE. 
 
 * The software is currently available on <a href="https://chaoning.github.io/fastGxE">github</a>.
-* Citation: Chao Ning, and Xiang Zhou (2025). fastGxE: Powering genome-wide detection of genotype-environment interactions in biobank studies.
+* Citation: Chao Ning, and Xiang Zhou (2026). Genome-wide detection of genotype–environment interactions at biobank scale with fastGxE. Nature Genetics. 58: 3028–3036.
 * Contact <a href="mailto:chaon@umich.edu">Chao Ning</a> with any questions, comments, or bugs reports.
 
 
@@ -159,7 +159,7 @@ association studies. Annals of Applied Statistics. 11(4): 2027-2051.
 GIFT is a Gene-based Integrative Fine-mapping for performing conditional TWAS analysis. GIFT examines one genomic region at a time, jointly models the GReX of all genes residing in the focal region, and carries out TWAS conditional analysis in a maximum likelihood framework. In the process, GIFT explicitly models the gene expression correlation and cis-SNP LD across different genes in the region and accounts for the uncertainty in the constructed GReX. As a result, GIFT provides effective type I error control, refines marginal TWAS associations into a much smaller set of putatively causal associations, and yields high statistical power with reduced false discoveries.
 
 * The software is currently available on <a href="https://yuanzhongshang.github.io/GIFT/">github</a>.
-* Citation: Lu Liu, Ran Yan, Ping Guo, Jiadong Ji, Weiming Gong, Fuzhong Xue, Zhongshang Yuan, and Xiang Zhou (2023). Conditional transcriptome-wide association study for fine-mapping causal genes. Nature Genetics. 56: 348–356.
+* Citation: Lu Liu, Ran Yan, Ping Guo, Jiadong Ji, Weiming Gong, Fuzhong Xue, Zhongshang Yuan, and Xiang Zhou (2024). Conditional transcriptome-wide association study for fine-mapping candidate causal genes. Nature Genetics. 56: 348–356.
 * Contact <a href="mailto:luliuu@umich.edu">Lu Liu</a> with any questions, comments, or bugs reports.
 
 
@@ -198,7 +198,7 @@ iMAP performs integrative mapping of pleiotropic association and functional anno
 IRIS (Integrative and Reference-Informed tissue Segmentation) is a method for spatial domain detection in spatially resolved transcriptomics (SRT). IRIS models multiple tissue slices jointly and segments each tissue slice into multiple spatial domains. IRIS also accounts for the spatial correlation structure commonly observed across locations on each tissue slice and explicitly models the similarity in cell type composition underling similar spatial domains across tissue slices. A unique feature of IRIS is its ability to incorporate a scRNA-seq data to serve as the reference for domain detection, which allows IRIS to seamlessly integrate the cell type specific transcriptomic profiles from the scRNA-seq reference to the SRT dataset to substantially improve the accuracy in spatial domain detection. As a result, IRIS is accurate, scalable, and robust for spatial domain detection across a range of SRT technologies with distinct spatial resolutions.
 
 * The software is currently available on <a href="https://github.com/YingMa0107/IRIS/">github</a>, with a tutorial available <a href="https://yingma0107.github.io/IRIS/">here</a>.
-* Citation: Ying Ma, and Xiang Zhou (2024). Integrative and reference-informed spatial domain detection for spatial transcriptomics. Nature Methods. 21: 1231-1244.
+* Citation: Ying Ma, and Xiang Zhou (2024). Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics. Nature Methods. 21: 1231-1244.
 * Contact <a href="mailto:ying_ma@brown.edu">Ying Ma</a> with any questions, comments, or bugs reports.
 
 
@@ -207,7 +207,7 @@ IRIS (Integrative and Reference-Informed tissue Segmentation) is a method for sp
 Logica (LOcal GenetIc Correlation across Ancestries) is a method specifically designed to estimate local genetic correlations across ancestries. Logica employs a bivariate linear mixed model that explicitly accounts for diverse LD patterns across ancestries, operates on GWAS summary statistics, and utilizes a maximum likelihood framework for robust inference. Logica enhances the accuracy of MoM estimates, produces well-controlled false discovery rates, and demonstrates greater power in detecting local genetically correlated regions. An important byproduct of Logica is its reformulation of a joint heritability test across ancestries, which explicitly accounts for the composite natural of the null hypothesis, resulting in well-calibrated P-values. 
 
 * The software is currently available <a href="https://github.com/borangao/Logica">github</a>.
-* Citation: Boran Gao, and Xiang Zhou (2025). Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics. 
+* Citation: Boran Gao, Zheng Li, and Xiang Zhou (2025). Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics. American Journal of Human Genetics. 112: 2789–2804.
 * Please contact <a href="mailto:gao824@purdue.edu">Boran Gao</a> with any questions, comments, or bug reports.
 
 
@@ -242,7 +242,7 @@ MAPIT is the software implementing the new strategy for mapping epistasis: inste
 MESuSiE is a method for multi-ancestry fine-mapping analysis in genome-wide association studies. MESuSiE explicitly models both shared and ancestry-specific causal variants across ancestries, properly accounts for the diverse LD pattern observed in different ancestries, relies on GWAS marginal summary statistics as input, and extends the recent scalable variational inference algorithm SuSiE, which was developed for ancestry-specific fine-mapping, towards scalable multi-ancestry fine-mapping.
 
 * The software is currently available on <a href="https://github.com/borangao/MESuSiE">github</a>.
-* Citation: Boran Gao, and Xiang Zhou (2022). MESuSiE: Multi-ancestry fine-mapping for scalable and powerful discovery of shared and ancestry-specific putative causal variants in genome-wide association studies. Nature Genetics. 56: 170-179.
+* Citation: Boran Gao, and Xiang Zhou (2024). MESuSiE: Multi-ancestry fine-mapping for scalable and powerful discovery of shared and ancestry-specific putative causal variants in genome-wide association studies. Nature Genetics. 56: 170-179.
 * Contact <a href="mailto:borang@umich.edu">Boran Gao</a> with any questions, comments, or bugs reports.
 
 
@@ -251,7 +251,7 @@ MESuSiE is a method for multi-ancestry fine-mapping analysis in genome-wide asso
 METRO is a method that leverages expression data collected from multiple genetic ancestries to enhance the power of TWAS. METRO incorporates expression prediction models constructed from multiple ancestries through a joint likelihood-based inference framework, allowing us to account for the uncertainty in the prediction models constructed in each expression study. In addition, METRO is capable of inferring the contribution of expression prediction models in different genetic ancestries towards explaining and informing the gene-trait association, allowing us to interrogate the ancestry-dependent transcriptomic mechanisms underlying gene-trait association.
 
 * The package is currently available at <a href="https://github.com/zhengli09/METRO">github</a>.
-* Citation: Zheng Li, Wei Zhao, Lulu Shang, Thomas H Mosley, Sharon LR Kardia, Jennifer A. Smith, and Xiang Zhou (2021). METRO: Multi-ancestry transcriptome-wide association studies for powerful gene-trait association detection. American Journal of Human Genetics. 109: 783-801.
+* Citation: Zheng Li, Wei Zhao, Lulu Shang, Thomas H Mosley, Sharon LR Kardia, Jennifer A. Smith, and Xiang Zhou (2022). METRO: Multi-ancestry transcriptome-wide association studies for powerful gene-trait association detection. American Journal of Human Genetics. 109: 783-801.
 * Contact <a href="mailto:zlisph@umich.edu">Zheng Li</a> with any questions, comments, or bugs reports.
 
 
@@ -269,7 +269,7 @@ MRAID is a software for carrying out Mendelian randomization analysis. MRAID bor
 mtPGS is a method that constructs accurate PGS for a target trait of interest through leveraging multiple traits relevant to the target trait. Specifically, mtPGS borrows SNP effect size similarity information between the target trait and its relevant traits to improve the effect size estimation on the target trait, thus achieving accurate PGS. In the process, mtPGS flexibly models the shared genetic architecture between the target and the relevant traits to achieve robust performance, while explicitly accounting for the environmental covariance among them to accommodate different study designs with various sample overlap patterns. In addition, mtPGS uses only summary statistics as input and relies on a deterministic algorithm with several algebraic techniques for scalable computation.
 
 * The software is currently available on <a href="https://github.com/xuchang0201/mtPGS">github</a>.
-* Citation: Chang Xu, Santhi Ganesh, and Xiang Zhou (2023). mtPGS: Leverage multiple correlated traits for accurate polygenic score construction.
+* Citation: Chang Xu, Santhi Ganesh, and Xiang Zhou (2023). mtPGS: Leverage multiple correlated traits for accurate polygenic score construction. American Journal of Human Genetics. 110: 1673–1689.
 * Contact <a href="mailto:xuchang@umich.edu">Chang Xu</a> with any questions, comments, or bugs reports.
 
 
@@ -304,7 +304,7 @@ PQLseq is a method that fits generalized linear mixed models for analyzing RNA s
 
 * PQLseq is available on <a href="https://github.com/xzhoulab/PQLseq">github</a> and <a href="https://cran.r-project.org/web/packages/PQLseq/index.html">CRAN</a>, with a <a href="PQLseqManual.pdf">User Manual</a> (last edited on 03/20/2018) and <a href="pqlseq_SA_update.R">an updated R script</a> for accessing the residuals, tau1 and tau2 (modified on 04/05/2023).
 * PQLseq 2, which is a faster re-implementation of PQLseq, is available on <a href="https://github.com/zhengli09/PQLseq2">github</a>. 
-* Citation: Shiquan Sun\*, Jiaqiang Zhu\*, Sahar Mozaffari, Carole Ober, Mengjie Chen and Xiang Zhou (2018). Heritability estimation and differential analysis with generalized linear mixed models in genomic sequencing studies. Bioinformatics. 35: 487-496.
+* Citation: Shiquan Sun\*, Jiaqiang Zhu\*, Sahar Mozaffari, Carole Ober, Mengjie Chen and Xiang Zhou (2019). Heritability estimation and differential analysis of count data with generalized linear mixed models in genomic sequencing studies. Bioinformatics. 35: 487-496.
 * Contact <a href="mailto:sqsunsph@xjtu.edu.cn">Shiquan Sun</a> or <a href="mailto:jiaqiang@umich.edu">Jiaqiang Zhu</a> with any questions, comments, or bugs reports for PQLseq, and contact <a href="mailto:zlisph@umich.edu">Zheng Li</a> with any questions, comments, or bugs reports for PQLseq2.
 
 
@@ -313,7 +313,7 @@ PQLseq is a method that fits generalized linear mixed models for analyzing RNA s
 PredInterval is designed to quantify phenotype prediction uncertainty through the construction of well-calibrated prediction intervals. PredInterval is non-parametric in natural and extracts information based on quantiles of phenotypic residuals through cross-validations, thus achieving well-calibrated coverage of true phenotypic values across a range of settings and traits with distinct genetic architecture. In addition, the PredInterval framework is general and can be paired with any PGS method. 
 
 * The software is available on <a href="https://github.com/xuchang0201/PredInterval">github</a>.
-* Citation: Chang Xu, Santhi Ganesh, and Xiang Zhou (2025). Statistical construction of calibrated prediction intervals for polygenic score based phenotype prediction. Nature Genetics. 57: 2891–2900.
+* Citation: Chang Xu, Santhi Ganesh, and Xiang Zhou (2025). Statistical construction of calibrated prediction intervals for polygenic score-based phenotype prediction. Nature Genetics. 57: 2891–2900.
 * Contact <a href="mailto:xuchang@umich.edu">Chang Xu</a> with any questions, comments, or bugs reports.
 
 
@@ -342,7 +342,7 @@ scFoundry runs more than a dozen single-cell foundation models (scFMs) alongside
 sdSuSiE is a software designed for powerful and scalable sex-dimorphic fine-mapping. sdSuSiE explicitly models sex differences in genetic effects while properly accounting for correlations between different types of genetic effects induced by LD and sample imbalance between sexes. It uses summary statistics from sex-stratified GWASs as inputs and extends the recent scalable variational inference algorithm SuSiE to fine-map sex-dimorphic effects. As a result, sdSuSiE achieves well-calibrated credible set coverage and posterior inclusion probabilities (PIPs), demonstrating high statistical power with controlled false discovery rates, all while maintaining computational efficiency. 
 
 * The software is available on <a href="https://yuanzhongshang.github.io/sdSuSiE/">github</a>.
-* Citation: Lu Liu, Zhongshang Yuan, and Xiang Zhou (2025). Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies. 
+* Citation: Lu Liu, Zhongshang Yuan, and Xiang Zhou (2026). Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies. Nature Communications. 17. doi: 10.1038/s41467-026-79257-3.
 * Contact <a href="mailto:luliuu@umich.edu">Lu Liu</a> with any questions, comments, or bugs reports.
 
 
@@ -405,7 +405,7 @@ SPICE is a probabilistic framework to identify somatic copy number variations (C
 SRTsim is a software simulator for generating synthetic spatially resolved transcriptomic (SRT) data based on a wide variety of SRT techniques. SRTsim incorporates spatial localization information to simulate SRT expression count data in a reproducible and scalable fashion, thus facilitating SRT experimental design and methodology development. A key benefit of SRTsim is its ability to not only maintain various location-wise and gene-wise SRT count properties but also preserve the spatial expression patterns of the SRT data on the tissue, thus making it feasible to evaluate SRT method performance for various SRT-specific analytic tasks using the synthetic data.
 
 * The software is currently available on <a href="https://xzhoulab.github.io/SRTsim/">github</a>.
-* Citation: Jiaqiang Zhu*, Lulu Shang*, and Xiang Zhou (2023). SRTsim: spatial pattern preserving simulations for spatially resolved transcriptomics. 24: 39.
+* Citation: Jiaqiang Zhu*, Lulu Shang*, and Xiang Zhou (2023). SRTsim: spatial pattern preserving simulations for spatially resolved transcriptomics. Genome Biology. 24: 39.
 * Contact <a href="mailto:jiaqiang@umich.edu">Jiaqiang Zhu</a> or <a href="mailto:lshang@mdanderson.org">Lulu Shang</a> with any questions, comments, or bugs reports.
 
 
@@ -436,7 +436,7 @@ VIPER is a method that performs Variability Preserving ImPutation for Expression
 
 * The package is currently available on <a href="https://github.com/ChenMengjie/VIPER">github</a>.
 * All analysis scripts used in the paper is available <a href="https://github.com/ChenMengjie/Vpaper2018">here</a>.
-* Citation: Mengjie Chen and Xiang Zhou (2018). VIPER: variability-preserving imputation foraccurate gene expression recovery insingle-cell RNA sequencing studies. Genome Biology. 19:196.
+* Citation: Mengjie Chen and Xiang Zhou (2018). VIPER: Variability-preserving imputation for accurate gene expression recovery in single-cell RNA sequencing studies. Genome Biology. 19:196.
 * Contact <a href="mailto:mengjiechen@uchicago.edu"> Mengjie Chen </a> with any questions, comments, or bugs reports.
 
 
@@ -454,5 +454,5 @@ VINTAGE is a unified statistical framework for integrative analysis of GWAS and 
 WHODAD is a software package implementing the WHODAD method for paternity inference from low-coverage sequencing data.
 
 * Software <a href="whodad.tar">version 1.00alpha</a> (compiled on 10/16/2015), with a <a href="WHODADmanual.pdf">User Manual</a> (last edited on 10/20/2015).
-* Citation: Noah Snyder-Mackler, William H Majoros, Michael L Yuan, Amanda O Shaver, Jacob B Gordon, Gisela H Kopp, Stephen A Schlebusch, Jeffrey D Wall, Susan C Alberts, Sayan Mukherjee, Xiang Zhou, and Jenny Tung (2016). Efficient genome-wide sequencing and low-coverage pedigree analysis from non-invasively collected
+* Citation: Noah Snyder-Mackler, William H Majoros, Michael L Yuan, Amanda O Shaver, Jacob B Gordon, Gisela H Kopp, Stephen A Schlebusch, Jeffrey D Wall, Susan C Alberts, Sayan Mukherjee, Xiang Zhou, and Jenny Tung (2016). Efficient genome-wide sequencing and low-coverage pedigree analysis from noninvasively collected
 samples. Genetics. 203: 699-714.

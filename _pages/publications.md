@@ -12,20 +12,22 @@ The full list of publications is available on <u><a href="https://scholar.google
 
 ## 2026
 
-* Peiyao Zhao, Ying Ma# and Xiang Zhou# (2026). Enhancing cell type deconvolution in spatial transcriptomics through incorporating multiple reference panels. PLOS Genetics. in press.
-* Chao Ning, and Xiang Zhou (2026). Genome-wide detection of genotype–environment interactions at biobank scale with fastGxE. Nature Genetics. in press.
-* Lu Liu, Zhongshang Yuan#, and Xiang Zhou# (2026). Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies. Nature Communications. in press.
-* Peijun Wu, and Xiang Zhou (2026). Canon enables causal inference of downstream genes in single-cell CRISPR studies using instrumental variable analysis. Proc Natl Acad Sci U.S.A. 123: e2525359123.
+* Peiyao Zhao, Justin A. Colacino, Ying Ma# and Xiang Zhou# (2026). Enhancing cell type deconvolution in spatial transcriptomics through incorporating multiple reference panels. PLOS Genetics. 22: e1012345.
+* Chao Ning, and Xiang Zhou (2026). Genome-wide detection of genotype–environment interactions at biobank scale with fastGxE. Nature Genetics. 58: 3028–3036.
+* Lu Liu, Zhongshang Yuan#, and Xiang Zhou# (2026). Sex-dimorphic fine-mapping with summary statistics in genome-wide association studies. Nature Communications. 17. <a href="https://doi.org/10.1038/s41467-026-79257-3">doi: 10.1038/s41467-026-79257-3</a>.
+* Peijun Wu, and Xiang Zhou (2026). Canon enables causal inference of downstream genes in single-cell CRISPR studies via instrumental variable analysis. Proc Natl Acad Sci U.S.A. 123: e2525359123.
+* Jade Xiaoqing Wang, Zhao-Hua Lu, Wilburn E. Reddick, Heather M. Conklin, John O. Glass, Lisa Jacola, Arzu Onar-Thomas, Sima Jeha, Cheng Cheng, Xiang Zhou#, and Yimei Li# (2026). High-dimensional mediation analysis with network mediators: Applications to pediatric acute lymphoblastic leukemia. Statistics in Medicine. 45: e70756.
 * Chang Xu\*, Siyu Hou\*, and Xiang Zhou (2026). Calibrated prediction intervals for polygenic scores: Updated comparisons, contextual calibration, and data normalization. <a href="https://www.medrxiv.org/content/10.64898/2026.05.15.26353336v1">medRxiv</a>.
 * Haihan Zhang, Kevin He, Lam C. Tsoi, and Xiang Zhou (2026). mFABIO: An integrative multi-tissue TWAS fine-mapping approach to prioritize potentially causal genes and tissues underlying binary traits. PLOS Genetics. 22: e1012157.
+* Boran Gao#, Zheng Li, and Xiang Zhou# (2026). Protocol: Estimating cross-ancestry local genetic correlation using Logica. STAR Protocols. 7: 104299.
 
 ## 2025
 
 * Siyu Hou, Wenjing Ma, and Xiang Zhou (2025). FastCCC: A permutation-free framework for scalable, robust, and reference-based cell-cell communication analysis in single cell transcriptomics studies. Nature Communications. 16: 11428.
 * Boran Gao#, Zheng Li, and Xiang Zhou# (2025). Logica: A likelihood framework for cross-ancestry local genetic correlation estimation using summary statistics. American Journal of Human Genetics. 112: 2789-2804. 
 * Jade Xiaoqing Wang, and Xiang Zhou (2025). ELLA: Modeling subcellular spatial variation of gene expression within cells in high-resolution spatial transcriptomics. Nature Communications. 16: 9920.
-* Chang Xu, Santhi Ganesh, and Xiang Zhou (2025). Statistical construction of calibrated prediction intervals for polygenic score based phenotype prediction. Nature Genetics. 57: 2891–2900.
-* Zheng Li, and Xiang Zhou (2025). Towards improved fine-mapping of candidate causal variants. Nature Review Genetics. 26: 847–861. <a href="https://xiangzhou.github.io/files/2025_Li_Zhou_NRG.pdf">PDF</a>.
+* Chang Xu, Santhi Ganesh, and Xiang Zhou (2025). Statistical construction of calibrated prediction intervals for polygenic score-based phenotype prediction. Nature Genetics. 57: 2891–2900.
+* Zheng Li, and Xiang Zhou (2025). Towards improved fine-mapping of candidate causal variants. Nature Reviews Genetics. 26: 847–861. <a href="https://xiangzhou.github.io/files/2025_Li_Zhou_NRG.pdf">PDF</a>.
 * Liye Zhang\*, Lu Liu\*, Jiadong Ji, Ran Yan, Ping Guo, Weiming Gong, Fuzhong Xue, Xiang Zhou#, and Zhongshang Yuan# (2025). Efficient Mendelian randomization analysis with self-adaptive determination of sample structure and multiple pleiotropic effects. American Journal of Human Genetics. 112: 1962-1978.
 * Lulu Shang\*, Peijun Wu\*, and Xiang Zhou (2025). Statistical identification of cell type-specific spatially variable genes in spatial transcriptomics. Nature Communications. 16: 1059.
 
@@ -51,9 +53,9 @@ The full list of publications is available on <u><a href="https://scholar.google
 * Peiyao Zhao, Jiaqiang Zhu, Ying Ma, and Xiang Zhou (2022). Modeling zero inflation is not necessary for spatial transcriptomics. Genome Biology. 23: 118.
 * Fred Boehm, and Xiang Zhou (2022). Statistical methods for Mendelian randomization in genome-wide association studies: A review. Computational and Structural Biotechnology Journal. 20: 2338-2351.
 * Satwik Acharyya, Xiang Zhou#, and Veerabhadran Baladandayuthapani# (2022). SpaceX: gene co-expression network estimation for spatial transcriptomics. Bioinformatics. 38: 5033–5041. 
-* Ying Ma, and Xiang Zhou (2022). Spatially informed cell type deconvolution for spatial transcriptomics. Nature Biotechnology. 40: 1349–1359.
+* Ying Ma, and Xiang Zhou (2022). Spatially informed cell-type deconvolution for spatial transcriptomics. Nature Biotechnology. 40: 1349–1359.
 * Zheng Li, Wei Zhao, Lulu Shang, Thomas H Mosley, Sharon LR Kardia, Jennifer A Smith, and Xiang Zhou (2022). METRO: Multi-ancestry transcriptome-wide association studies for powerful gene-trait association detection. American Journal of Human Genetics. 109: 783-801.
-* Sheng Yang, and Xiang Zhou (2022). <a href="http://www.pgsfusion.net/#/">PGS-Server</a>: Accuracy, robustness, and transferability of polygenic score methods for biobank scale studies. Briefings in Bioinformatics. 22: bbac039.
+* Sheng Yang, and Xiang Zhou (2022). <a href="http://www.pgsfusion.net/#/">PGS-Server</a>: Accuracy, robustness, and transferability of polygenic score methods for biobank scale studies. Briefings in Bioinformatics. 23: bbac039.
 * Wei Liu, Xu Liao, Yi Yang, Huazhen Lin, Joe Yeong, Xiang Zhou#, Xingjie Shi#, Jin Liu# (2022). Joint dimension reduction and clustering analysis of single-cell RNA-seq and spatial transcriptomics data. Nucleic Acids Research. 50: e72.
 * Jialu Hu, Mengjie Chen, and Xiang Zhou (2022). Effective and scalable single-cell data alignment with non-linear canonical correlation analysis. Nucleic Acids Research. 50: e21.
 * Zhongshang Yuan, Lu Liu, Ping Guo, Ran Yan, Fuzhong Xue, and Xiang Zhou (2022). Likelihood based Mendelian randomization analysis with automated instrument selection and horizontal pleiotropic modeling. Science Advances. 8: eabl5744.
@@ -69,13 +71,13 @@ The full list of publications is available on <u><a href="https://scholar.google
 * Huanhuan Zhu, and Xiang Zhou (2021). Transcriptome-wide association studies: A view from Mendelian randomization. Quantitative Biology. 9: 107–121
 * Lu Liu, Ping Zeng, Fuzhong Xue, Zhongshang Yuan, and Xiang Zhou (2021). Multi-trait transcriptome-wide association studies with probabilistic Mendelian randomization. American Journal of Human Genetics. 108: 240-256.
 * Ping Zeng, Jing Dai, Siyi Jin, and Xiang Zhou (2021). Aggregating multiple expression prediction models improves the power of transcriptome wide association studies. Human Molecular Genetics. 30: 939–951.
-* Huanhuan Zhu\*, Lulu Shang\*, and Xiang Zhou (2021). A review of the statistical methods for identifying trait-relevant tissues and cell types. Frontiers in Genetics. 11: 587887.
+* Huanhuan Zhu\*, Lulu Shang\*, and Xiang Zhou (2021). A review of statistical methods for identifying trait-relevant tissues and cell types. Frontiers in Genetics. 11: 587887.
 * Yue Fan, Huanhuan Zhu, Yanyi Song, Qinke Peng, and Xiang Zhou (2021). Efficient and effective control of confounding in eQTL mapping studies through joint differential expression and Mendelian randomization analyses. Bioinformatics. 37: 296–302.
 * Boran Gao, Can Yang, Jin Liu, and Xiang Zhou (2021). Accurate genetic and environmental covariance estimation with composite likelihood in genome-wide association studies. PLOS Genetics. e1009293.
 
 ## 2020
 
-* Zhongshang Yuan, Huanhuan Zhu, Ping Zeng, Sheng Yang, Shiquan Sun, Can Yang, Jin Liu, and Xiang Zhou (2020). Testing and controlling for horizontal pleiotropy with the probabilistic Mendelian randomization in transcriptome-wide association studies. Nature Communications. 11: 3861.
+* Zhongshang Yuan, Huanhuan Zhu, Ping Zeng, Sheng Yang, Shiquan Sun, Can Yang, Jin Liu, and Xiang Zhou (2020). Testing and controlling for horizontal pleiotropy with probabilistic Mendelian randomization in transcriptome-wide association studies. Nature Communications. 11: 3861.
 * Tae Hyun Kim, Xiang Zhou#, and Mengjie Chen# (2020). Demystifying "drop-outs" in single-cell UMI data. Genome Biology. 21: 196.
 * Huanhuan Zhu, and Xiang Zhou (2020). Statistical methods for SNP heritability estimation and partition: A review. Computational and Structural Biotechnology Journal. 18: 1557-1568.
 * Sheng Yang, and Xiang Zhou (2020). Accurate and scalable construction of polygenic scores in large biobank data sets. American Journal of Human Genetics. 106: 679-693.
@@ -89,16 +91,16 @@ The full list of publications is available on <u><a href="https://scholar.google
 
 * Shiquan Sun, Jiaqiang Zhu, Ying Ma and Xiang Zhou (2019). Accuracy, robustness and scalability of dimensionality reduction methods for single-cell RNA-seq analysis. Genome Biology. 20: 269. 
 * Yue Fan, Tauras P. Vilgalys, Shiquan Sun, Qinke Peng, Jenny Tung and Xiang Zhou (2019). IMAGE: High-powered detection of genetic effects on DNA methylation using integrated methylation QTL mapping and allele-specific analysis. Genome Biology. 20: 220.
-* Ping Zeng, Ting Wang, Junnian Zheng and Xiang Zhou (2019). Causal association of type 2 diabetes on amyotrophic lateral sclerosis: New evidence from Mendelian randomization using GWAS summary statistics. BMC Medicine. 17: 225.
+* Ping Zeng, Ting Wang, Junnian Zheng and Xiang Zhou (2019). Causal association of type 2 diabetes with amyotrophic lateral sclerosis: New evidence from Mendelian randomization using GWAS summary statistics. BMC Medicine. 17: 225.
 * Patricia M Schnepp, Mengjie Chen, Evan T Keller and Xiang Zhou (2019). SNV identification from single-cell RNA sequencing data. Human Molecular Genetics. 28: 3569–3583.
 * Ping Zeng, Xinghao Yu and Xiang Zhou (2019). Birth weight is not causally associated with adult asthma: results from instrumental variable analyses. Scientific Reports. 9:7647.
-* Ping Zeng and Xiang Zhou (2019). Causal association between birth weight and adult diseases: Evidence from a Mendelian randomization analysis. Frontier in Genetics. 10:618.
+* Ping Zeng and Xiang Zhou (2019). Causal association between birth weight and adult diseases: Evidence from a Mendelian randomization analysis. Frontiers in Genetics. 10: 618.
 * Ping Zeng and Xiang Zhou (2019). Causal effects of blood lipids on amyotrophic lateral sclerosis: A Mendelian randomization study. Human Molecular Genetics. 28: 688-697.
 * Shiquan Sun\*, Jiaqiang Zhu\*, Sahar Mozaffari, Carole Ober, Mengjie Chen and Xiang Zhou (2019). Heritability estimation and differential analysis of count data with generalized linear mixed models in genomic sequencing studies. Bioinformatics. 35: 487-496.
 
 ## 2018
 
-* Mengjie Chen and Xiang Zhou (2018). VIPER: Variability-preserving imputation for accurate gene expression recovery in single cell RNA sequencing studies. Genome Biology. 19:196.
+* Mengjie Chen and Xiang Zhou (2018). VIPER: Variability-preserving imputation for accurate gene expression recovery in single-cell RNA sequencing studies. Genome Biology. 19:196.
 * Ping Zeng, Xingjie Hao and Xiang Zhou (2018). Pleiotropic mapping and annotation selection in genome-wide association studies with penalized Gaussian mixture models. Bioinformatics. 34: 2797-2807. 
 * Lorin Crawford#, Kris C. Wood, Xiang Zhou# and Sayan Mukherjee# (2018). Bayesian approximate kernel regression with variable selection. Journal of the American Statistical Association. 113: 1710-1721.
 * Xingjie Hao, Ping Zeng, Shujun Zhang and Xiang Zhou (2018). Identifying and exploiting trait-relevant tissues with multiple functional annotations in genome-wide association studies. PLOS Genetics. e1007186.
@@ -114,7 +116,7 @@ The full list of publications is available on <u><a href="https://scholar.google
 
 ## 2016
 
-* Noah Snyder-Mackler, William H Majoros, Michael L Yuan, Amanda O Shaver, Jacob B Gordon, Gisela H Kopp, Stephen A Schlebusch, Jeffrey D Wall, Susan C Alberts, Sayan Mukherjee, Xiang Zhou# and Jenny Tung# (2016). Efficient genome-wide sequencing and low-coverage pedigree analysis from non-invasively collected samples. Genetics. 203: 699-714.
+* Noah Snyder-Mackler, William H Majoros, Michael L Yuan, Amanda O Shaver, Jacob B Gordon, Gisela H Kopp, Stephen A Schlebusch, Jeffrey D Wall, Susan C Alberts, Sayan Mukherjee, Xiang Zhou# and Jenny Tung# (2016). Efficient genome-wide sequencing and low-coverage pedigree analysis from noninvasively collected samples. Genetics. 203: 699-714.
 
 ## 2015
 
@@ -138,4 +140,4 @@ The full list of publications is available on <u><a href="https://scholar.google
 * Xiang Zhou, Fan Wang (2010). Effects of neuronal PIK3C3/Vps34 deletion on autophagy and beyond. Autophagy. 6(6): 798-799. 
 * Xiang Zhou, Liangli Wang, Hiroshi Hasegawa, Priyanka Amin, Bao-Xia Han, Shinjiro Kaneko, Youwen He, Fan Wang (2010). Deletion of PIK3C3/Vps34 in sensory neurons causes rapid neurodegeneration by disrupting the endosomal but not the autophagic pathway. Proc Natl Acad Sci U.S.A. 107(20): 9424-9429.
 * Xiang Zhou\*, J. Ramesh Babu\*, Susana da Silva\*, Qing Shu, Isabella A. Graef, Tim Oliver, Toshifumi Tomoda, Tomomi Tani, Marie W. Wooten, and Fan Wang (2007). Unc-51-like kinase 1/2-mediated endocytic processes regulate filopodia extension and branching of sensory axons. Proc Natl Acad Sci U.S.A. 104(14): 5842-5847.
-* Xiang Zhou, Jin-Ju Li, Long-Chuan Yu (2003). Plastic changes of calcitonin gene-related peptide in morphine tolerance: a behavioral and immunohistochemical study in rats. Journal of Neuroscience Research. 74: 622-629. 
+* Xiang Zhou, Jin-Ju Li, Long-Chuan Yu (2003). Plastic changes of calcitonin gene-related peptide in morphine tolerance: behavioral and immunohistochemical study in rats. Journal of Neuroscience Research. 74: 622-629. 
